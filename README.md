@@ -42,8 +42,4 @@ A GitHub Actions workflow (`.github/workflows/build.yml`) builds the exe and ins
 
 [MIT](LICENSE). Third-party components: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
----
 
-## Кратко по-русски
-
-SoundReplay — программа в системном трее для Windows. Постоянно слушает звук компьютера (и, по желанию, микрофон) и по горячей клавише F3 сохраняет последние 10 с – 5 мин в mp3, а по F4 начинает и останавливает запись. Установщик — на странице [Releases](../../releases). Исходный код открыт под лицензией MIT.
