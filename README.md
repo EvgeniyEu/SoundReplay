@@ -11,7 +11,7 @@ A lightweight Windows tray app that listens to your PC audio (and, optionally, y
 * English and Russian interface (chosen in the installer)
 * Self-contained: no extra software or codecs required
 
-Files are saved to `Downloads\SR30` by default and named by time, e.g. `14꞉30.mp3` (Windows does not allow `:` in file names, so U+A789 is used).
+
 
 ## Download
 
